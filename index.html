@@ -43,12 +43,6 @@
     .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:42px}.stat{border:1px solid var(--border);border-radius:14px;padding:21px;background:#fffdfa8c}.stat strong{font:800 23px 'Manrope';color:var(--plum)}.stat span{display:block;color:var(--muted);font-size:12px;margin-top:2px}
     .feature{display:grid;grid-template-columns:1fr 1fr;gap:25px;padding:28px;border:1px solid var(--border);background:var(--surface);border-radius:19px;box-shadow:var(--shadow)}.project-visual{min-height:300px;border-radius:13px;background:linear-gradient(130deg,#e6d6da,#d8cfdb 40%,#b7b3c0);padding:25px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}.project-visual::before{content:'';width:320px;height:320px;border-radius:50%;border:1px solid #ffffff88;position:absolute;right:-100px;top:-150px}.mock{width:94%;max-width:395px;background:#fffaf7;border-radius:11px;box-shadow:0 18px 32px #49374422;overflow:hidden;transform:rotate(-4deg)}.mock-head{height:26px;border-bottom:1px solid #ddd4d4;display:flex;gap:5px;align-items:center;padding-left:12px}.mock-head i{width:6px;height:6px;border-radius:50%;background:#d3bbc8}.mockbody{padding:26px}.mockbody h4{font:800 23px 'Manrope';color:#5a3f59;margin:0}.mockbody p{font-size:11px;color:#84727d;margin:7px 0 15px}.mockbars{display:flex;gap:10px}.mockbars span{height:63px;flex:1;background:linear-gradient(140deg,#ded2d9,#f1e8e4);border-radius:7px}.project-details{display:flex;flex-direction:column;justify-content:center;padding:7px}.kicker{font-size:11px;font-weight:800;letter-spacing:1.2px;color:var(--plum2);text-transform:uppercase}.project-details h3{font:800 26px/1.22 'Manrope';letter-spacing:-1px;margin:12px 0}.project-details p,.proj p{color:var(--muted)}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}.tag{border:1px solid #dcd1d7;background:#f9f5f6;color:#62445d;border-radius:5px;padding:5px 9px;font-size:11px;font-weight:700}.scope{padding-left:18px;margin:14px 0 0;color:#655e68}.scope li{margin:7px 0}.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:19px}.proj{background:var(--surface);border:1px solid var(--border);border-radius:17px;padding:27px;box-shadow:var(--shadow)}.proj .number{height:41px;width:41px;display:grid;place-items:center;border-radius:12px;background:#eae0e7;color:var(--plum);font-weight:800}.proj h3{font:800 22px 'Manrope';letter-spacing:-.6px;margin:18px 0 9px}.proj p{margin:0;font-size:14px}.proj .tags{margin-top:19px}.note{font-size:12px;color:var(--muted);margin-top:18px}
 
-    .briefing-project{grid-column:1/-1;display:grid;grid-template-columns:112px minmax(0,1fr);gap:26px;align-items:start}
-    .briefing-icon{display:block;width:112px;height:112px;border-radius:22px;box-shadow:0 9px 20px #49374419;object-fit:cover}
-    .briefing-copy h3{margin:10px 0 9px;font-size:26px}
-    .briefing-copy p{font-size:14px;line-height:1.75}
-    @media(max-width:600px){.briefing-project{grid-template-columns:1fr;gap:16px;padding:18px}.briefing-icon{width:72px;height:72px;border-radius:16px}.briefing-copy h3{font-size:23px}}
-    @media print{.briefing-project{display:block}.briefing-icon{display:none}.briefing-copy h3{font-size:14px}}
     /* Projeto ritmo. — visualização pública ilustrativa, sem dados pessoais */
     .ritmo-project{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);align-items:center;gap:30px;padding:27px}
     .ritmo-project .ritmo-copy h3{margin:12px 0 11px;font-size:30px}
@@ -208,15 +202,13 @@
             </div>
           </div>
         </article>
-        <article class="proj briefing-project" aria-labelledby="briefing-title">
-          <img class="briefing-icon" src="/the-morning-briefing/icones/icone-192.png" width="112" height="112" alt="" loading="lazy">
-          <div class="briefing-copy">
-            <div class="kicker">Produto independente • Jornal digital</div>
+        <article class="proj" aria-labelledby="briefing-title">
+          <img class="number" src="/the-morning-briefing/icones/icone-192.png" width="41" height="41" alt="" loading="lazy" style="object-fit:cover">
+            <div class="kicker" style="margin-top:20px">Produto independente • Jornal digital</div>
             <h3 id="briefing-title">The Morning Briefing</h3>
             <p>Jornal digital que reúne notícias, análises e contexto em seis editorias: economia e finanças, tecnologia e negócios, cultura, ciência, sociedade e esporte. Combina curadoria de informação com apoio de IA, automação editorial e uma experiência de leitura responsiva, com arquivo de edições, busca e possibilidade de instalação como aplicativo.</p>
             <div class="tags"><span class="tag">Produto digital</span><span class="tag">IA generativa</span><span class="tag">Automação editorial</span><span class="tag">PWA</span></div>
             <div class="ritmo-actions"><a class="btn" href="https://marinalomeu.github.io/the-morning-briefing/" target="_blank" rel="noopener noreferrer">Acessar o jornal ↗</a></div>
-          </div>
         </article>
         <article class="proj"><div class="number">02</div><div class="kicker" style="margin-top:20px">Produto independente • Preparação para mercado</div><h3>Voya</h3><p>Aplicativo mobile concebido como produto digital próprio. O trabalho contempla estruturação do produto, arquitetura e desenvolvimento de software, além de conversas e propostas comerciais relacionadas à futura entrada no mercado. Funcionalidades e detalhes estratégicos permanecem reservados.</p><div class="tags"><span class="tag">Mobile</span><span class="tag">Desenvolvimento de produto</span><span class="tag">IA assistida</span><span class="tag">Planejamento de lançamento</span></div></article>
       <article class="proj"><div class="number">03</div><div class="kicker" style="margin-top:20px">Projeto pessoal • IA & automação</div><h3>Jarvis Lite</h3><p>Projeto de assistente pessoal inteligente, com foco em produtividade, interação por voz e automações. Explora integrações com agenda digital e ferramentas de gestão de tarefas, priorizando uma solução leve para uso cotidiano.</p><div class="tags"><span class="tag">Assistente de IA</span><span class="tag">Automação</span><span class="tag">Integrações</span><span class="tag">Produtividade</span></div></article>
