@@ -203,6 +203,16 @@
             </div>
           </div>
         </article>
+        <article class="proj briefing-project" aria-labelledby="gerenciador-title">
+          <img class="briefing-icon" src="/gerenciador-demo/icone.svg" width="112" height="112" alt="" loading="lazy">
+          <div class="briefing-copy">
+            <div class="kicker">Web application • Project management</div>
+            <h3 id="gerenciador-title">Project manager</h3>
+            <p>Project and task management platform for small teams. It brings together kanban board, list, calendar and workload views; sprints and goals; subtasks, dependencies, recurrence and custom fields; role-based access and restricted projects. It includes an integration with Claude, which lets people query and update tasks through conversation with controlled permissions, and live screen updates across users.</p>
+            <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Cloudflare Workers</span><span class="tag">Neon / PostgreSQL</span><span class="tag">AI integration (MCP)</span></div>
+            <div class="ritmo-actions"><a class="btn" href="https://marinalomeu.github.io/gerenciador-demo/" target="_blank" rel="noopener noreferrer">Try the demo ↗</a><small>Fictional data · no login · nothing is saved · interface in Portuguese</small></div>
+          </div>
+        </article>
         <article class="proj briefing-project" aria-labelledby="briefing-title">
           <img class="briefing-icon" src="/the-morning-briefing/icones/icone-192.png" width="112" height="112" alt="" loading="lazy">
           <div class="briefing-copy">
@@ -248,7 +258,7 @@
         form.reset();
         status.textContent = 'Message sent! Thank you for reaching out.';
       } catch (error) {
-        status.textContent = 'I couldn't confirm your message was sent. Please try again shortly.';
+        status.textContent = 'I couldn’t confirm your message was sent. Please try again shortly.';
       } finally {
         button.disabled = false;
         button.textContent = 'Send message ↗';
