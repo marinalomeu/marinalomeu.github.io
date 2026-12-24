@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f2ef" />
+  <meta name="description" content="Projetos de Marina Lomeu: Gerenciador de projetos, The Morning Briefing, ritmo., plataforma educacional e outros." />
+  <!-- Prévia de compartilhamento do portfólio, aprovada para o LinkedIn. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Marina Lomeu - Portfolio" />
+  <meta property="og:title" content="Projetos — Marina Lomeu" />
+  <meta property="og:description" content="Projetos de Marina Lomeu: Gerenciador de projetos, The Morning Briefing, ritmo., plataforma educacional e outros." />
+  <meta property="og:url" content="https://marinalomeu.github.io/projetos/" />
+  <meta property="og:image" content="https://marinalomeu.github.io/portfolio-preview.jpg?v=1" />
+  <meta property="og:image:secure_url" content="https://marinalomeu.github.io/portfolio-preview.jpg?v=1" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Página inicial do portfólio de Marina Lomeu, com o título Entre ideias e soluções." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Projetos — Marina Lomeu" />
+  <meta name="twitter:description" content="Projetos de Marina Lomeu: Gerenciador de projetos, The Morning Briefing, ritmo., plataforma educacional e outros." />
+  <meta name="twitter:image" content="https://marinalomeu.github.io/portfolio-preview.jpg?v=1" />
+  <link rel="canonical" href="https://marinalomeu.github.io/projetos/" />
+<link rel="alternate" hreflang="pt-BR" href="https://marinalomeu.github.io/projetos/" />
+<link rel="alternate" hreflang="en" href="https://marinalomeu.github.io/en/projects/" />
+<link rel="alternate" hreflang="x-default" href="https://marinalomeu.github.io/projetos/" />
+<meta property="og:locale:alternate" content="en_US" />
+  <title>Projetos — Marina Lomeu</title>
+  <link rel="icon" type="image/png" sizes="256x256" href="/ml-icon.png" />
+  <link rel="apple-touch-icon" href="/ml-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body id="top">
+<script>
+(function(){
+  const key='marina_portfolio_language';
+  const requested=new URLSearchParams(location.search).get('lang');
+  if(requested==='pt'||requested==='en'){
+    try{localStorage.setItem(key,requested)}catch(e){}
+    if(requested==='en')location.replace('/en/projects/'+location.hash);
+    return;
+  }
+  let saved=null;
+  try{saved=localStorage.getItem(key)}catch(e){}
+  const browser=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();
+  if(saved==='en'||(!saved&&browser.startsWith('en')))location.replace('/en/projects/'+location.search+location.hash);
+})();
+</script>
+<header class="top"><div class="w"><a class="brand" href="/">marina<b>.</b>lomeu</a><nav class="links" aria-label="Navegação principal"><a href="/#sobre">Sobre</a><a href="/#projetos">Projetos</a><a href="/#experiencia">Trajetória</a><a href="/#competencias">Competências</a></nav><a class="pill" href="#contato">Contato</a><div class="lang" role="group" aria-label="Idioma do site"><a href="/projetos/?lang=pt" data-site-lang="pt" lang="pt-BR" aria-current="page">PT</a><a href="/en/projects/?lang=en" data-site-lang="en" lang="en">EN</a></div><details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="/#sobre">Sobre</a><a href="/#projetos">Projetos</a><a href="/#experiencia">Trajetória</a><a href="/#competencias">Competências</a></nav></details></div></header>
+<main>
+<section class="phead"><div class="w"><a class="back" href="/#projetos">← Voltar</a><h1>Projetos</h1><nav class="jump"><a href="#gerenciador">Gerenciador</a><a href="#briefing">The Morning Briefing</a><a href="#ritmo">ritmo.</a><a href="#educacional">Plataforma educacional</a><a href="#outros">Outros</a></nav></div></section>
+<section class="band plum" id="gerenciador"><div class="w g"><div><p class="kind">Aplicação web</p><h2>Gerenciador de projetos</h2><dl><dt>Para quem</dt><dd>Equipes pequenas que precisam organizar projetos e tarefas.</dd><dt>O que reúne</dt><dd>Kanban, calendário, carga de trabalho, sprints, metas e controle de acesso por perfil.</dd><dt>Diferencial</dt><dd>Integração com o Claude para consultar e atualizar tarefas por conversa, com permissões controladas.</dd></dl><p class="stack">React, TypeScript, Cloudflare Workers, PostgreSQL, MCP</p><div class="acts"><a class="btn" href="https://marinalomeu.github.io/gerenciador-demo/" target="_blank" rel="noopener noreferrer">Testar demonstração ↗</a></div></div><div class="shots"><img class="d" src="/assets/ger.jpg" srcset="/assets/ger-800.jpg 800w, /assets/ger.jpg 1440w" sizes="(max-width:900px) 85vw, 600px" width="1440" height="900" loading="lazy" alt="Painel do Gerenciador"><img class="m" src="/assets/ger-m.jpg" width="440" height="952" loading="lazy" alt="Gerenciador no celular"></div></div></section>
+<section class="band r tone" id="briefing"><div class="w g"><div class="shots"><img class="d" src="/assets/mb.jpg" srcset="/assets/mb-800.jpg 800w, /assets/mb.jpg 1440w" sizes="(max-width:900px) 85vw, 600px" width="1440" height="900" loading="lazy" alt="Capa do The Morning Briefing"><img class="m" src="/assets/mb-m.jpg" width="440" height="952" loading="lazy" alt="The Morning Briefing no celular"></div><div><p class="kind">Produto independente</p><h2>The Morning Briefing</h2><dl><dt>O que é</dt><dd>Jornal digital com notícias, análises e contexto em seis editorias.</dd><dt>Como funciona</dt><dd>Curadoria com apoio de IA e automação editorial. Atualizado todos os dias às 10h30.</dd><dt>Experiência</dt><dd>Leitura responsiva, arquivo de edições, busca e instalação como aplicativo.</dd></dl><div class="acts"><a class="btn" href="https://marinalomeu.github.io/the-morning-briefing/" target="_blank" rel="noopener noreferrer">Acessar o jornal ↗</a></div></div></div></section>
+<section class="band white" id="ritmo"><div class="w g"><div><p class="kind">Projeto pessoal, código público</p><h2>ritmo.</h2><dl><dt>Para quê</dt><dd>Registrar séries e cargas e transformar consistência em dados.</dd><dt>O que fiz</dt><dd>Do levantamento de requisitos ao deploy, com desenvolvimento assistido por IA.</dd></dl><p class="stack">Next.js, React, TypeScript, PostgreSQL, Vercel</p><div class="acts"><a class="btn" href="https://ritmo-treinos-coral.vercel.app/demo" target="_blank" rel="noopener noreferrer">Testar demonstração ↗</a></div></div><div class="shots"><img class="d" src="/assets/ritmo.jpg" srcset="/assets/ritmo-800.jpg 800w, /assets/ritmo.jpg 1440w" sizes="(max-width:900px) 85vw, 600px" width="1440" height="900" loading="lazy" alt="Tela inicial do ritmo."><img class="m" src="/assets/ritmo-m.jpg" width="440" height="952" loading="lazy" alt="ritmo. no celular"></div></div></section>
+<section class="band r edu-band" id="educacional"><div class="w"><div class="g"><div><div class="shots" role="img" aria-label="Ilustração da plataforma educacional: trilha de módulos, videoaula e materiais, em desktop e celular"><div class="d ui" aria-hidden="true"><div class="in"><div class="side"><div class="logo">learn.</div><div class="mod done"><span class="ck">✓</span>Boas-vindas</div><div class="mod done"><span class="ck">✓</span>Módulo 1</div><div class="mod on"><span class="ck"></span>Módulo 2</div><div class="mod off"><span class="ck"></span>Módulo 3</div><div class="mod off"><span class="ck"></span>Módulo 4</div></div><div class="main"><div class="sm">Módulo 2, aula 3</div><div class="ttl">Videoaula</div><div class="vid"><i></i></div><div class="mats"><div><b>Progresso</b>3 de 6 aulas</div><div class="go">Próxima aula</div></div></div></div></div>
+<div class="m ui" aria-hidden="true"><div class="ph"><div class="logo">learn.</div><div class="ttl">Sua trilha</div><div class="pr"></div><div class="mod done"><span class="ck">✓</span>Boas-vindas</div><div class="mod done"><span class="ck">✓</span>Módulo 1</div><div class="mod on"><span class="ck"></span>Módulo 2</div><div class="mod off"><span class="ck"></span>Módulo 3</div><div class="mod off"><span class="ck"></span>Módulo 4</div></div></div></div><p class="cap">Ilustração da solução. As telas reais são confidenciais.</p></div>
+<div><p class="kind">Projeto para cliente</p><h2>Plataforma educacional digital</h2><dl><dt>O desafio</dt><dd>Levar serviços educacionais para o digital.</dd><dt>A solução</dt><dd>Plataforma web com conteúdo em trilhas e videoaulas produzidas com apoio de IA, a partir dos roteiros do cliente.</dd><dt>Meu papel</dt><dd>Condução do projeto: gestão do produto, requisitos, desenho de processos e desenvolvimento.</dd></dl></div></div>
+<div class="how" id="metodo"><h3>Como trabalho: as etapas deste projeto</h3><ol class="steps"><li><h3>Entender</h3><p>Requisitos, escopo e funcionalidades.</p></li><li><h3>Desenhar</h3><p>Jornada do aluno e fluxos operacionais.</p></li><li><h3>Construir</h3><p>Desenvolvimento web com apoio de IA.</p></li><li><h3>Acompanhar</h3><p>Custos e comunicação com o cliente e investidor.</p></li></ol></div></div></section>
+<section class="band white" id="outros"><div class="w"><h2>Também fiz</h2><div class="mini"><div><h3>Voya</h3><p>Aplicativo mobile próprio, em preparação para o mercado. Detalhes reservados.</p></div><div><h3>Jarvis Lite</h3><p>Assistente pessoal com voz, agenda e automações.</p></div><div><h3>Sites para profissionais</h3><p>Websites para clientes e projetos demonstrativos.</p></div><div><h3>Identidade visual</h3><p>Marcas e materiais para pequenos negócios, sobretudo do setor alimentício.</p></div></div></div></section>
+<section class="band plum contact" id="contato"><div class="w"><div><h2>Vamos conversar?</h2><p>Tem um projeto, uma oportunidade ou uma ideia para compartilhar? Envie uma mensagem e responderei assim que possível.</p><div class="acts"><a class="btn" href="https://www.linkedin.com/in/marinalomeu" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="btn o" href="https://github.com/marinalomeu" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
+<form id="contact-form" data-sending="Enviando..." data-ok="Mensagem enviada! Obrigada pelo contato." data-error="Não foi possível confirmar o envio. Tente novamente em instantes." action="https://formspree.io/f/mqppjlla" method="POST"><label>Seu nome<input name="name" type="text" autocomplete="name" maxlength="120" required></label><label>Seu e-mail<input name="email" type="email" autocomplete="email" maxlength="254" required></label><label>Assunto<select name="subject" required><option value="" disabled selected>Selecione um assunto</option><option>Oportunidade profissional</option><option>Projeto ou parceria</option><option>Outro assunto</option></select></label><label>Mensagem<textarea name="message" required minlength="10" maxlength="3000" placeholder="Como posso ajudar?"></textarea></label><input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="trap"><p class="privacy">Os dados fornecidos serão usados apenas para responder ao seu contato.</p><button class="btn" type="submit">Enviar mensagem</button><div id="form-status" role="status" aria-live="polite"></div></form></div></section>
+</main>
+<footer><div class="w"><span>© <span id="year">2026</span> Marina Lomeu</span><nav aria-label="Rodapé"><a href="#top">Voltar ao topo</a></nav></div></footer>
+<script src="/assets/site.js"></script>
+</body>
+</html>
